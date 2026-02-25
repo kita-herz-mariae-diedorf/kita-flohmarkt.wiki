@@ -18,17 +18,54 @@ Verteiler 2 (Diedorf)
 
 Verteiler 3 (Diedorf)
 =====================
-Getränkemarkt
-Die Steinwirts
-Niedermeier Bäckerei (2)
-Bahnhof
-Physiotherapie arm Rathausplatz
-Herzstück
-Diez
+* Getränkemarkt
+* Die Steinwirts
+* Niedermeier Bäckerei (2)
+* Bahnhof
+* Physiotherapie arm Rathausplatz
+* Herzstück
+* Diez
 
-Verteiler 4 (Lettenbach)
-========================
+Verteiler 4 (Lettenbach & Anhausen)
+===================================
+* Kindergarten Lettenbach
+* Kindergarten Anhausen
+* Pfarrheim Anhausen
 
 
+Verteiler 5 (Biburg & Steppach)
+===============================
+* Kindergarten Biburg und Steppach
+* Spielstulbe
+* Kindergarten
+* TSV Turnhalle
+
+Verteiler 6 (Stadtbergen)
+=========================
+* Kindergarten Virchowstraße
+* Kinderarzt Dr. Voigt
 
 
+Verteiler 7 (Neusäß)
+====================
+* Kinderarzt Dr. Timnik
+* Uniklinik Augsburg
+
+
+Verteiler 8 (Kriegshaber)
+=========================
+* Kindergarten Kriegshaber
+* Hebammenpraxis Fit for Family
+
+
+Verteiler 9 (Gessertshausen)
+============================
+* Kindergarten
+* Spielwaren Huttner
+* Metzgerei Dichtl (eigene Pins & Hammer mitbringen)
+
+
+Verteiler 10 (Kutzenhausen)
+===========================
+* Kindergarten
+* Schule
