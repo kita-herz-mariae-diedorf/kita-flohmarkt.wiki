@@ -30,7 +30,7 @@ Verteiler 4 (Lettenbach & Anhausen)
 ===================================
 * Kindergarten Lettenbach (Villa Kunterbunt)
 * Kindergarten Anhausen
-* Pfarrheim Anhausen
+* Pfarrheim Anhausen (Öffnungszeiten: Di 14.00 - 17.00 Uhr, Do 10.30 - 12.00 Uhr)
 
 
 Verteiler 5 (Biburg & Steppach)
