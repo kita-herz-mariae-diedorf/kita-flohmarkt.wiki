@@ -12,9 +12,9 @@ Verteiler 2 (Diedorf)
 
 * Marktapotheke
 * Kinderärzte Dr. Stroh/Dr. Wawatschek
-* REWE und Getränkemarkt
+* REWE
 * Schule und kleine Turnhalle (Plakate im Sekretariat abgeben)
-* Schmuttertallhalle (Plakat bei der Gemeinde abgeben)
+* Schmuttertallhalle (Plakat bei der Gemeinde in der Lindenstr. 5 abgeben)
 
 Verteiler 3 (Diedorf)
 =====================
