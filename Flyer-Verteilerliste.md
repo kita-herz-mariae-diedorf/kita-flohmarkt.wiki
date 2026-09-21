@@ -28,7 +28,7 @@ Verteiler 3 (Diedorf)
 
 Verteiler 4 (Lettenbach & Anhausen)
 ===================================
-* Kindergarten Lettenbach
+* Kindergarten Lettenbach (Villa Kunterbunt)
 * Kindergarten Anhausen
 * Pfarrheim Anhausen
 
